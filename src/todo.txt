@@ -1,0 +1,11 @@
+Access Token Şifreleme (şu an DisableAccessTokenEncryption() olabilir)
+Signing/Encryption Key Rotation (güvenlik için anahtar yenileme)
+Custom Claims (örneğin tenant ID veya kullanıcı durumu gibi ek bilgiler)
+Distributed caching (refresh token revocation vs. için)
+Consent remember/unremember (kullanıcı tekrar tekrar onay vermesin)
+
+options.AddDevelopmentSigningCertificate();
+options.AddDevelopmentEncryptionCertificate();
+Bu satırlar sadece development içindir. Production’da şu yapılmalı:
+
+Gerçek bir X.509 sertifika veya X509Store ya da Azure Key Vault gibi bir provider ile entegrasyon
